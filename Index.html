@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flavors & Fires Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav id="navbar">
+    <div class="nav-inner">
+        <div class="logo">🔥 Flavors & Fires</div>
+        <ul id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <div class="hero-text">
+        <h1>Welcome to Flavors & Fires</h1>
+        <p>Authentic food. Open fire cooking. Good vibes.</p>
+        <a href="#menu" class="btn">View Menu</a>
+        <a href="#reservation" class="btn btn-white">Reserve a Table</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="wrap">
+        <h2>About Us</h2>
+        <hr>
+        <div class="about-flex">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500&q=80" alt="Restaurant">
+            <div class="about-text">
+                <h3>Our Story</h3>
+                <p>Flavors & Fires was started in 2018 by Chef Aryan Mehta in Bandra, Mumbai. What started as a small 20-seat restaurant has now become one of the most loved places in the city.</p>
+                <p>We cook everything over real wood fire which gives our food a unique smoky taste. All our ingredients are fresh and bought locally every day.</p>
+                <p>Our goal is simple — give you a great meal and send you home happy.</p>
+
+                <h3>Why Choose Us?</h3>
+                <ul class="why-list">
+                    <li>🔥 Open fire cooking — smoky and delicious</li>
+                    <li>🌿 Fresh ingredients sourced daily</li>
+                    <li>👨‍🍳 Experienced chefs with 10+ years</li>
+                    <li>🏡 Cozy and comfortable ambience</li>
+                </ul>
+
+                <h3>Meet Our Chef</h3>
+                <div class="chef-box">
+                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=150&q=80" alt="Chef Aryan">
+                    <div>
+                        <strong>Chef Aryan Mehta</strong>
+                        <p>Head Chef & Founder</p>
+                        <p>14 years of experience. Trained in Mumbai and Delhi. Loves making people feel at home through food.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="gray-bg">
+    <div class="wrap">
+        <h2>Our Menu</h2>
+        <hr>
+        <p style="text-align:center; color:#666; margin-bottom:24px;">Click a category to filter the menu</p>
+
+        <div class="filter-btns">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="starter">Starters</button>
+            <button class="filter-btn" data-filter="main">Main Course</button>
+            <button class="filter-btn" data-filter="dessert">Desserts</button>
+            <button class="filter-btn" data-filter="beverage">Beverages</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+
+            <div class="menu-card" data-category="starter">
+                <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=400&q=80" alt="Chicken Tikka">
+                <div class="card-info">
+                    <span class="tag">Starter</span>
+                    <h4>Smoked Chicken Tikka</h4>
+                    <p>Chicken marinated in yogurt and spices, cooked in clay tandoor.</p>
+                    <strong>₹320</strong>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="starter">
+                <img src="https://images.unsplash.com/photo-1485962398705-ef6a13c41e8f?w=400&q=80" alt="Prawn Koliwada">
+                <div class="card-info">
+                    <span class="tag">Starter</span>
+                    <h4>Prawn Koliwada</h4>
+                    <p>Mumbai style crispy fried prawns. Tangy and spicy.</p>
+                    <strong>₹450</strong>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="starter">
+                <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400&q=80" alt="Mushroom Crostini">
+                <div class="card-info">
+                    <span class="tag">Starter</span>
+                    <h4>Mushroom Crostini</h4>
+                    <p>Toasted bread with sauteed mushrooms and garlic cream.</p>
+                    <strong>₹270</strong>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="main">
+                <img src="https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=400&q=80" alt="Lamb Rogan Josh">
+                <div class="card-info">
+                    <span class="tag">Main Course</span>
+                    <h4>Lamb Rogan Josh</h4>
+                    <p>Slow cooked lamb in Kashmiri spices. Served with naan.</p>
+                    <strong>₹680</strong>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="main">
+                <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&q=80" alt="Butter Paneer">
+                <div class="card-info">
+                    <span class="tag">Main Course</span>
+                    <h4>Butter Paneer Masala</h4>
+                    <p>Soft paneer in a rich tomato and butter gravy.</p>
+                    <strong>₹420</strong>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="main">
+                <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=400&q=80" alt="Grilled Sea Bass">
+                <div class="card-info">
+                    <span class="tag">Main Course</span>
+                    <h4>Grilled Sea Bass</h4>
+                    <p>Sea bass grilled on open fire with lemon butter sauce.</p>
+                    <strong>₹750</strong>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400&q=80" alt="Gulab Jamun Cheesecake">
+                <div class="card-info">
+                    <span class="tag">Dessert</span>
+                    <h4>Gulab Jamun Cheesecake</h4>
+                    <p>Cheesecake topped with warm gulab jamun. Our specialty!</p>
+                    <strong>₹290</strong>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="dessert">
+                <img src="https://images.getrecipekit.com/20250325120225-how-20to-20make-20chocolate-20molten-20lava-20cake-20in-20the-20microwave.png?width=650&quality=90&" alt="Chocolate Lava Cake">
+                <div class="card-info">
+                    <span class="tag">Dessert</span>
+                    <h4>Chocolate Lava Cake</h4>
+                    <p>Warm cake with molten chocolate inside. Served with ice cream.</p>
+                    <strong>₹310</strong>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="beverage">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80" alt="Mango Cooler">
+                <div class="card-info">
+                    <span class="tag">Beverage</span>
+                    <h4>Spiced Mango Cooler</h4>
+                    <p>Fresh mango drink with black salt and chaat masala.</p>
+                    <strong>₹180</strong>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="beverage">
+                <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=400&q=80" alt="Masala Chai">
+                <div class="card-info">
+                    <span class="tag">Beverage</span>
+                    <h4>Kadak Masala Chai</h4>
+                    <p>Strong tea with ginger, cardamom and cinnamon.</p>
+                    <strong>₹80</strong>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="no-results" style="display:none; text-align:center; color:#999; margin-top:20px;">No items in this category.</p>
+    </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation">
+    <div class="wrap">
+        <h2>Make a Reservation</h2>
+        <hr>
+        <p style="text-align:center; color:#666; margin-bottom:30px;">Fill in the form below and we will confirm your booking.</p>
+
+        <div class="res-layout">
+            <div class="res-info">
+                <h3>Opening Hours</h3>
+                <p>Monday – Thursday: 12 PM to 11 PM</p>
+                <p>Friday – Sunday: 12 PM to 11:30 PM</p>
+                <br>
+                <h3>Contact</h3>
+                <p>📞 +91 98765 43210</p>
+                <p>📍 12, Hill Road, Bandra West, Mumbai</p>
+                <br>
+                <p style="background:#fff8f0; border-left:3px solid #e07b2a; padding:12px; font-size:0.88rem;">
+                    For groups of 8 or more, please call us directly.
+                </p>
+            </div>
+
+            <form id="reservation-form">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="res-name" placeholder="Your full name">
+                    <span class="err" id="err-name"></span>
+                </div>
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" id="res-email" placeholder="yourname@email.com">
+                    <span class="err" id="err-email"></span>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number *</label>
+                    <input type="tel" id="res-phone" placeholder="10 digit mobile number">
+                    <span class="err" id="err-phone"></span>
+                </div>
+                <div class="form-group">
+                    <label>Date *</label>
+                    <input type="date" id="res-date">
+                    <span class="err" id="err-date"></span>
+                </div>
+                <div class="form-group">
+                    <label>Time *</label>
+                    <select id="res-time">
+                        <option value="">-- Select Time --</option>
+                        <option value="12:00">12:00 PM</option>
+                        <option value="13:30">1:30 PM</option>
+                        <option value="19:00">7:00 PM</option>
+                        <option value="20:00">8:00 PM</option>
+                        <option value="21:00">9:00 PM</option>
+                    </select>
+                    <span class="err" id="err-time"></span>
+                </div>
+                <div class="form-group">
+                    <label>Number of Guests *</label>
+                    <select id="res-guests">
+                        <option value="">-- Select --</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                        <option>6</option>
+                        <option>7</option>
+                    </select>
+                    <span class="err" id="err-guests"></span>
+                </div>
+                <div class="form-group">
+                    <label>Special Requests (optional)</label>
+                    <textarea id="res-msg" rows="3" placeholder="Allergies, occasion, seating preference..."></textarea>
+                </div>
+                <button type="submit" class="btn" style="width:100%;">Confirm Reservation</button>
+                <div id="res-success" class="success-msg" style="display:none;">
+                    ✅ Reservation confirmed! We will send details to your email.
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events" class="gray-bg">
+    <div class="wrap">
+        <h2>Upcoming Events</h2>
+        <hr>
+        <p style="text-align:center; color:#666; margin-bottom:30px;">Come join us for some fun evenings!</p>
+
+        <div class="events-grid">
+
+            <div class="event-card">
+                <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=500&q=80" alt="Jazz Night">
+                <div class="event-body">
+                    <span class="event-date-tag">June 28, 2025</span>
+                    <h3>Jazz & Dine Night</h3>
+                    <p>Live jazz music every last Friday of the month. Special dinner menu for the evening. Candlelit tables and great atmosphere.</p>
+                    <p>⏰ 7:30 PM – 11 PM &nbsp;|&nbsp; ₹200 entry</p>
+                    <a href="#reservation" class="btn" style="margin-top:12px; display:inline-block;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <img src="https://images.unsplash.com/photo-1529543544282-ea669407fca3?w=500&q=80" alt="Family Brunch">
+                <div class="event-body">
+                    <span class="event-date-tag">July 6, 2025</span>
+                    <h3>Sunday Family Brunch</h3>
+                    <p>All-you-can-eat Sunday brunch every week. Kids under 10 eat free! Fun activities for children. Great for the whole family.</p>
+                    <p>⏰ 11 AM – 3 PM &nbsp;|&nbsp; ₹899 per adult</p>
+                    <a href="#reservation" class="btn" style="margin-top:12px; display:inline-block;">Book Now</a>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=500&q=80" alt="Chef Table">
+                <div class="event-body">
+                    <span class="event-date-tag">July 19, 2025</span>
+                    <h3>Chef's Table Evening</h3>
+                    <p>An exclusive 8-course meal made personally by Chef Aryan. Only 12 seats available. A very special experience you will not forget.</p>
+                    <p>⏰ 8 PM – 11:30 PM &nbsp;|&nbsp; ₹2,500 per person</p>
+                    <a href="#reservation" class="btn" style="margin-top:12px; display:inline-block;">Book Now</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <div class="wrap">
+        <h2>Gallery</h2>
+        <hr>
+        <p style="text-align:center; color:#666; margin-bottom:30px;">Some pictures from our restaurant</p>
+
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80" alt="Restaurant inside">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400&q=80" alt="Food plating">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&q=80" alt="Kitchen">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&q=80" alt="Dish">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400&q=80" alt="Desserts">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="Ambience">
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="gray-bg">
+    <div class="wrap">
+        <h2>Contact Us</h2>
+        <hr>
+        <p style="text-align:center; color:#666; margin-bottom:30px;">Have a question? Send us a message!</p>
+
+        <div class="contact-layout">
+            <div class="contact-info">
+                <h3>Our Details</h3>
+                <p>📍 12, Hill Road, Bandra West, Mumbai – 400050</p>
+                <p>📞 +91 98765 43210</p>
+                <p>📞 +91 22 2640 7890</p>
+                <p>📧 hello@flavorsandfires.com</p>
+                <br>
+                <h3>Hours</h3>
+                <p>Mon – Thu: 12 PM – 11 PM</p>
+                <p>Fri – Sun: 12 PM – 11:30 PM</p>
+                <br>
+                <h3>Follow Us</h3>
+                <p>
+                    <a href="#">Instagram</a> &nbsp;|&nbsp;
+                    <a href="#">Facebook</a> &nbsp;|&nbsp;
+                    <a href="#">Twitter</a>
+                </p>
+            </div>
+
+            <form id="contact-form">
+                <div class="form-group">
+                    <label>Your Name *</label>
+                    <input type="text" id="con-name" placeholder="Enter your name">
+                    <span class="err" id="err-con-name"></span>
+                </div>
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" id="con-email" placeholder="yourname@email.com">
+                    <span class="err" id="err-con-email"></span>
+                </div>
+                <div class="form-group">
+                    <label>Message *</label>
+                    <textarea id="con-msg" rows="5" placeholder="Write your message..."></textarea>
+                    <span class="err" id="err-con-msg"></span>
+                </div>
+                <button type="submit" class="btn" style="width:100%;">Send Message</button>
+                <div id="contact-success" class="success-msg" style="display:none;">
+                    ✅ Message sent! We will reply within 24 hours.
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="wrap">
+        <p>🔥 Flavors & Fires Restaurant</p>
+        <p>12, Hill Road, Bandra West, Mumbai | +91 98765 43210</p>
+        <p style="margin-top:10px;">
+            <a href="#home">Home</a> &nbsp;|&nbsp;
+            <a href="#about">About</a> &nbsp;|&nbsp;
+            <a href="#menu">Menu</a> &nbsp;|&nbsp;
+            <a href="#reservation">Reserve</a> &nbsp;|&nbsp;
+            <a href="#contact">Contact</a>
+        </p>
+        <p style="margin-top:16px; font-size:0.82rem; color:#aaa;">© 2024 Flavors & Fires. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Back to top -->
+<button id="back-to-top" onclick="window.scrollTo({top:0, behavior:'smooth'})">↑ Top</button>
+
+<script src="script.js"></script>
+</body>
+</html>
